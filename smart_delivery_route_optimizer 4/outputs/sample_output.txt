@@ -1,0 +1,17 @@
+SMART DELIVERY ROUTE OPTIMIZATION SYSTEM - SAMPLE OUTPUT
+Shortest path: Depot -> Market -> Mall -> Park
+Sample shortest path distance: 13.00 km
+
+Optimized delivery schedule:
+1. D101 at Market | arrival=8.0 min | deadline=25 min | ON TIME
+2. D103 at Mall | arrival=25.0 min | deadline=45 min | ON TIME
+3. D105 at Park | arrival=36.0 min | deadline=75 min | ON TIME
+4. D104 at Station | arrival=49.0 min | deadline=60 min | ON TIME
+5. D102 at Hospital | arrival=65.0 min | deadline=30 min | LATE
+
+Combined route: Depot -> Market -> Mall -> Park -> Station -> Hospital
+Total route distance: 22.00 km
+Estimated travel + service time: 72.00 min
+On-time deliveries: 4/5
+
+Note: output is generated from the included sample JSON data.

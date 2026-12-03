@@ -1,0 +1,32 @@
+[
+  {
+    "id": "D101",
+    "location": "Market",
+    "deadline": 25,
+    "service_time": 5
+  },
+  {
+    "id": "D102",
+    "location": "Hospital",
+    "deadline": 30,
+    "service_time": 7
+  },
+  {
+    "id": "D103",
+    "location": "Mall",
+    "deadline": 45,
+    "service_time": 5
+  },
+  {
+    "id": "D104",
+    "location": "Station",
+    "deadline": 60,
+    "service_time": 6
+  },
+  {
+    "id": "D105",
+    "location": "Park",
+    "deadline": 75,
+    "service_time": 5
+  }
+]

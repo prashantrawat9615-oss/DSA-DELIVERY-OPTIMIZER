@@ -1,0 +1,12 @@
+test_disconnected_graph (test_graph.TestDeliveryGraph.test_disconnected_graph) ... ok
+test_invalid_distance (test_graph.TestDeliveryGraph.test_invalid_distance) ... ok
+test_same_start_end (test_graph.TestDeliveryGraph.test_same_start_end) ... ok
+test_shortest_path (test_graph.TestDeliveryGraph.test_shortest_path) ... ok
+test_unknown_location (test_graph.TestDeliveryGraph.test_unknown_location) ... ok
+test_empty_schedule (test_scheduler.TestScheduler.test_empty_schedule) ... ok
+test_schedule_all_deliveries (test_scheduler.TestScheduler.test_schedule_all_deliveries) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.000s
+
+OK

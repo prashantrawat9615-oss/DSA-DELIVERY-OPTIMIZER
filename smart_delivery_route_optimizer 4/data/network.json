@@ -1,0 +1,69 @@
+{
+  "depot": "Depot",
+  "locations": [
+    "Depot",
+    "Market",
+    "College",
+    "Hospital",
+    "Mall",
+    "Station",
+    "Park"
+  ],
+  "roads": [
+    {
+      "from": "Depot",
+      "to": "Market",
+      "distance": 4
+    },
+    {
+      "from": "Depot",
+      "to": "College",
+      "distance": 6
+    },
+    {
+      "from": "Depot",
+      "to": "Hospital",
+      "distance": 5
+    },
+    {
+      "from": "Market",
+      "to": "College",
+      "distance": 3
+    },
+    {
+      "from": "Market",
+      "to": "Mall",
+      "distance": 6
+    },
+    {
+      "from": "College",
+      "to": "Mall",
+      "distance": 4
+    },
+    {
+      "from": "College",
+      "to": "Station",
+      "distance": 7
+    },
+    {
+      "from": "Hospital",
+      "to": "Station",
+      "distance": 5
+    },
+    {
+      "from": "Hospital",
+      "to": "Park",
+      "distance": 9
+    },
+    {
+      "from": "Mall",
+      "to": "Park",
+      "distance": 3
+    },
+    {
+      "from": "Station",
+      "to": "Park",
+      "distance": 4
+    }
+  ]
+}
